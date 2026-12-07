@@ -1,0 +1,11 @@
+{
+ "duration_s": 69.913,
+ "flash": [271, 275],
+ "fps": 30,
+ "note": "1 families arrive big top golden, 2 inside rings lion trapeze bleachers, 3 coating barrels canvas candle wick, 4 flame roof band families leaving, 5 exits helped animals led out, 6 memorial wreath golden, 7 safety clear exit fire crew, 8 memorial clear-exit callback golden",
+ "shots": [
+  {"id":1,"a":0,"b":271},{"id":2,"a":271,"b":541},{"id":3,"a":541,"b":904},
+  {"id":4,"a":904,"b":1192},{"id":5,"a":1192,"b":1443},{"id":6,"a":1443,"b":1680},
+  {"id":7,"a":1680,"b":1858},{"id":8,"a":1858,"b":2097}
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "full_duration": 69.913083,
+ "sentence_sum_raw": 71.591042,
+ "scale": 0.9765618860527271,
+ "sentences": [
+  {
+   "sentence": "In nineteen forty-four, a circus tent meant to keep out the rain had been coated with gasoline.",
+   "start": 0.0,
+   "end": 4.617,
+   "duration": 4.617,
+   "words": 17
+  },
+  {
+   "sentence": "On the sixth of July, thousands of families filled the Ringling Brothers big top in Hartford, Connecticut.",
+   "start": 4.617,
+   "end": 9.032,
+   "duration": 4.415,
+   "words": 17
+  },
+  {
+   "sentence": "Children watched the lions finish their act, while trapeze artists prepared high above the three rings.",
+   "start": 9.032,
+   "end": 14.083,
+   "duration": 5.051,
+   "words": 16
+  },
+  {
+   "sentence": "The tent stretched about four hundred and fifty feet, longer than a football field.",
+   "start": 14.083,
+   "end": 18.034,
+   "duration": 3.952,
+   "words": 14
+  },
+  {
+   "sentence": "Its canvas had been waterproofed with paraffin wax dissolved in thousands of gallons of gasoline.",
+   "start": 18.034,
+   "end": 22.594,
+   "duration": 4.559,
+   "words": 15
+  },
+  {
+   "sentence": "Wartime shortages had made safer materials hard to obtain.",
+   "start": 22.594,
+   "end": 25.88,
+   "duration": 3.286,
+   "words": 9
+  },
+  {
+   "sentence": "The coating shed rain beautifully, but it could also burn like a giant candle wick.",
+   "start": 25.88,
+   "end": 30.149,
+   "duration": 4.27,
+   "words": 15
+  },
+  {
+   "sentence": "At about twenty to three, a small flame appeared near the side wall.",
+   "start": 30.149,
+   "end": 33.58,
+   "duration": 3.431,
+   "words": 13
+  },
+  {
+   "sentence": "Nobody knows exactly how it started.",
+   "start": 33.58,
+   "end": 35.68,
+   "duration": 2.1,
+   "words": 6
+  },
+  {
+   "sentence": "Within minutes, fire raced across the roof, and the band kept playing to keep people calm.",
+   "start": 35.68,
+   "end": 39.747,
+   "duration": 4.067,
+   "words": 16
+  },
+  {
+   "sentence": "Families hurried toward the exits, but animal chutes and equipment blocked some of them.",
+   "start": 39.747,
+   "end": 43.757,
+   "duration": 4.009,
+   "words": 14
+  },
+  {
+   "sentence": "Performers, workers and neighbours helped children and strangers outside, and led animals to safety.",
+   "start": 43.757,
+   "end": 48.113,
+   "duration": 4.357,
+   "words": 14
+  },
+  {
+   "sentence": "Still, one hundred and sixty-seven people died, many of them children.",
+   "start": 48.113,
+   "end": 51.689,
+   "duration": 3.575,
+   "words": 11
+  },
+  {
+   "sentence": "One little girl was remembered for decades only as Little Miss fifteen sixty-five.",
+   "start": 51.689,
+   "end": 55.988,
+   "duration": 4.299,
+   "words": 13
+  },
+  {
+   "sentence": "Afterwards, Connecticut and the nation demanded flameproof tents, clear exits, trained fire crews and strict inspections.",
+   "start": 55.988,
+   "end": 61.936,
+   "duration": 5.948,
+   "words": 16
+  },
+  {
+   "sentence": "The big top never returned to Hartford.",
+   "start": 61.936,
+   "end": 64.267,
+   "duration": 2.331,
+   "words": 7
+  },
+  {
+   "sentence": "But every clear exit in a crowded tent still carries their lesson.",
+   "start": 64.267,
+   "end": 67.698,
+   "duration": 3.431,
+   "words": 12
+  },
+  {
+   "sentence": "Wonder must never come before safety.",
+   "start": 67.698,
+   "end": 69.913,
+   "duration": 2.215,
+   "words": 6
+  }
+ ]
+}

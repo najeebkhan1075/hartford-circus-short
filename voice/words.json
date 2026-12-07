@@ -1,0 +1,1157 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.124
+ },
+ {
+  "word": "nineteen",
+  "start": 0.164,
+  "end": 0.537
+ },
+ {
+  "word": "forty-four,",
+  "start": 0.577,
+  "end": 1.074
+ },
+ {
+  "word": "a",
+  "start": 1.114,
+  "end": 1.197
+ },
+ {
+  "word": "circus",
+  "start": 1.237,
+  "end": 1.527
+ },
+ {
+  "word": "tent",
+  "start": 1.567,
+  "end": 1.774
+ },
+ {
+  "word": "meant",
+  "start": 1.814,
+  "end": 2.063
+ },
+ {
+  "word": "to",
+  "start": 2.103,
+  "end": 2.227
+ },
+ {
+  "word": "keep",
+  "start": 2.267,
+  "end": 2.474
+ },
+ {
+  "word": "out",
+  "start": 2.514,
+  "end": 2.68
+ },
+ {
+  "word": "the",
+  "start": 2.72,
+  "end": 2.886
+ },
+ {
+  "word": "rain",
+  "start": 2.926,
+  "end": 3.133
+ },
+ {
+  "word": "had",
+  "start": 3.173,
+  "end": 3.339
+ },
+ {
+  "word": "been",
+  "start": 3.379,
+  "end": 3.586
+ },
+ {
+  "word": "coated",
+  "start": 3.626,
+  "end": 3.916
+ },
+ {
+  "word": "with",
+  "start": 3.956,
+  "end": 4.163
+ },
+ {
+  "word": "gasoline.",
+  "start": 4.203,
+  "end": 4.617
+ },
+ {
+  "word": "On",
+  "start": 4.617,
+  "end": 4.723
+ },
+ {
+  "word": "the",
+  "start": 4.763,
+  "end": 4.904
+ },
+ {
+  "word": "sixth",
+  "start": 4.944,
+  "end": 5.156
+ },
+ {
+  "word": "of",
+  "start": 5.196,
+  "end": 5.302
+ },
+ {
+  "word": "July,",
+  "start": 5.342,
+  "end": 5.553
+ },
+ {
+  "word": "thousands",
+  "start": 5.593,
+  "end": 5.946
+ },
+ {
+  "word": "of",
+  "start": 5.986,
+  "end": 6.092
+ },
+ {
+  "word": "families",
+  "start": 6.132,
+  "end": 6.449
+ },
+ {
+  "word": "filled",
+  "start": 6.489,
+  "end": 6.736
+ },
+ {
+  "word": "the",
+  "start": 6.776,
+  "end": 6.917
+ },
+ {
+  "word": "Ringling",
+  "start": 6.957,
+  "end": 7.275
+ },
+ {
+  "word": "Brothers",
+  "start": 7.315,
+  "end": 7.632
+ },
+ {
+  "word": "big",
+  "start": 7.672,
+  "end": 7.813
+ },
+ {
+  "word": "top",
+  "start": 7.853,
+  "end": 7.994
+ },
+ {
+  "word": "in",
+  "start": 8.034,
+  "end": 8.14
+ },
+ {
+  "word": "Hartford,",
+  "start": 8.18,
+  "end": 8.533
+ },
+ {
+  "word": "Connecticut.",
+  "start": 8.573,
+  "end": 9.032
+ },
+ {
+  "word": "Children",
+  "start": 9.032,
+  "end": 9.417
+ },
+ {
+  "word": "watched",
+  "start": 9.457,
+  "end": 9.799
+ },
+ {
+  "word": "the",
+  "start": 9.839,
+  "end": 10.01
+ },
+ {
+  "word": "lions",
+  "start": 10.05,
+  "end": 10.307
+ },
+ {
+  "word": "finish",
+  "start": 10.347,
+  "end": 10.647
+ },
+ {
+  "word": "their",
+  "start": 10.687,
+  "end": 10.944
+ },
+ {
+  "word": "act,",
+  "start": 10.984,
+  "end": 11.198
+ },
+ {
+  "word": "while",
+  "start": 11.238,
+  "end": 11.494
+ },
+ {
+  "word": "trapeze",
+  "start": 11.534,
+  "end": 11.877
+ },
+ {
+  "word": "artists",
+  "start": 11.917,
+  "end": 12.259
+ },
+ {
+  "word": "prepared",
+  "start": 12.299,
+  "end": 12.684
+ },
+ {
+  "word": "high",
+  "start": 12.724,
+  "end": 12.938
+ },
+ {
+  "word": "above",
+  "start": 12.978,
+  "end": 13.235
+ },
+ {
+  "word": "the",
+  "start": 13.275,
+  "end": 13.446
+ },
+ {
+  "word": "three",
+  "start": 13.486,
+  "end": 13.743
+ },
+ {
+  "word": "rings.",
+  "start": 13.783,
+  "end": 14.083
+ },
+ {
+  "word": "The",
+  "start": 14.083,
+  "end": 14.246
+ },
+ {
+  "word": "tent",
+  "start": 14.286,
+  "end": 14.49
+ },
+ {
+  "word": "stretched",
+  "start": 14.53,
+  "end": 14.939
+ },
+ {
+  "word": "about",
+  "start": 14.979,
+  "end": 15.224
+ },
+ {
+  "word": "four",
+  "start": 15.264,
+  "end": 15.468
+ },
+ {
+  "word": "hundred",
+  "start": 15.508,
+  "end": 15.835
+ },
+ {
+  "word": "and",
+  "start": 15.875,
+  "end": 16.039
+ },
+ {
+  "word": "fifty",
+  "start": 16.079,
+  "end": 16.324
+ },
+ {
+  "word": "feet,",
+  "start": 16.364,
+  "end": 16.609
+ },
+ {
+  "word": "longer",
+  "start": 16.649,
+  "end": 16.935
+ },
+ {
+  "word": "than",
+  "start": 16.975,
+  "end": 17.179
+ },
+ {
+  "word": "a",
+  "start": 17.219,
+  "end": 17.301
+ },
+ {
+  "word": "football",
+  "start": 17.341,
+  "end": 17.708
+ },
+ {
+  "word": "field.",
+  "start": 17.748,
+  "end": 18.034
+ },
+ {
+  "word": "Its",
+  "start": 18.034,
+  "end": 18.198
+ },
+ {
+  "word": "canvas",
+  "start": 18.238,
+  "end": 18.523
+ },
+ {
+  "word": "had",
+  "start": 18.563,
+  "end": 18.726
+ },
+ {
+  "word": "been",
+  "start": 18.766,
+  "end": 18.97
+ },
+ {
+  "word": "waterproofed",
+  "start": 19.01,
+  "end": 19.541
+ },
+ {
+  "word": "with",
+  "start": 19.581,
+  "end": 19.785
+ },
+ {
+  "word": "paraffin",
+  "start": 19.825,
+  "end": 20.192
+ },
+ {
+  "word": "wax",
+  "start": 20.232,
+  "end": 20.396
+ },
+ {
+  "word": "dissolved",
+  "start": 20.436,
+  "end": 20.844
+ },
+ {
+  "word": "in",
+  "start": 20.884,
+  "end": 21.006
+ },
+ {
+  "word": "thousands",
+  "start": 21.046,
+  "end": 21.454
+ },
+ {
+  "word": "of",
+  "start": 21.494,
+  "end": 21.617
+ },
+ {
+  "word": "gallons",
+  "start": 21.657,
+  "end": 21.983
+ },
+ {
+  "word": "of",
+  "start": 22.023,
+  "end": 22.145
+ },
+ {
+  "word": "gasoline.",
+  "start": 22.185,
+  "end": 22.594
+ },
+ {
+  "word": "Wartime",
+  "start": 22.594,
+  "end": 22.996
+ },
+ {
+  "word": "shortages",
+  "start": 23.036,
+  "end": 23.538
+ },
+ {
+  "word": "had",
+  "start": 23.578,
+  "end": 23.78
+ },
+ {
+  "word": "made",
+  "start": 23.82,
+  "end": 24.071
+ },
+ {
+  "word": "safer",
+  "start": 24.111,
+  "end": 24.413
+ },
+ {
+  "word": "materials",
+  "start": 24.453,
+  "end": 24.955
+ },
+ {
+  "word": "hard",
+  "start": 24.995,
+  "end": 25.247
+ },
+ {
+  "word": "to",
+  "start": 25.287,
+  "end": 25.437
+ },
+ {
+  "word": "obtain.",
+  "start": 25.477,
+  "end": 25.88
+ },
+ {
+  "word": "The",
+  "start": 25.88,
+  "end": 26.056
+ },
+ {
+  "word": "coating",
+  "start": 26.096,
+  "end": 26.45
+ },
+ {
+  "word": "shed",
+  "start": 26.49,
+  "end": 26.71
+ },
+ {
+  "word": "rain",
+  "start": 26.75,
+  "end": 26.971
+ },
+ {
+  "word": "beautifully,",
+  "start": 27.011,
+  "end": 27.585
+ },
+ {
+  "word": "but",
+  "start": 27.625,
+  "end": 27.802
+ },
+ {
+  "word": "it",
+  "start": 27.842,
+  "end": 27.975
+ },
+ {
+  "word": "could",
+  "start": 28.015,
+  "end": 28.279
+ },
+ {
+  "word": "also",
+  "start": 28.319,
+  "end": 28.54
+ },
+ {
+  "word": "burn",
+  "start": 28.58,
+  "end": 28.801
+ },
+ {
+  "word": "like",
+  "start": 28.841,
+  "end": 29.062
+ },
+ {
+  "word": "a",
+  "start": 29.102,
+  "end": 29.19
+ },
+ {
+  "word": "giant",
+  "start": 29.23,
+  "end": 29.495
+ },
+ {
+  "word": "candle",
+  "start": 29.535,
+  "end": 29.844
+ },
+ {
+  "word": "wick.",
+  "start": 29.884,
+  "end": 30.149
+ },
+ {
+  "word": "At",
+  "start": 30.149,
+  "end": 30.278
+ },
+ {
+  "word": "about",
+  "start": 30.318,
+  "end": 30.574
+ },
+ {
+  "word": "twenty",
+  "start": 30.614,
+  "end": 30.914
+ },
+ {
+  "word": "to",
+  "start": 30.954,
+  "end": 31.082
+ },
+ {
+  "word": "three,",
+  "start": 31.122,
+  "end": 31.421
+ },
+ {
+  "word": "a",
+  "start": 31.461,
+  "end": 31.547
+ },
+ {
+  "word": "small",
+  "start": 31.587,
+  "end": 31.843
+ },
+ {
+  "word": "flame",
+  "start": 31.883,
+  "end": 32.14
+ },
+ {
+  "word": "appeared",
+  "start": 32.18,
+  "end": 32.565
+ },
+ {
+  "word": "near",
+  "start": 32.605,
+  "end": 32.819
+ },
+ {
+  "word": "the",
+  "start": 32.859,
+  "end": 33.03
+ },
+ {
+  "word": "side",
+  "start": 33.07,
+  "end": 33.284
+ },
+ {
+  "word": "wall.",
+  "start": 33.324,
+  "end": 33.58
+ },
+ {
+  "word": "Nobody",
+  "start": 33.58,
+  "end": 33.94
+ },
+ {
+  "word": "knows",
+  "start": 33.98,
+  "end": 34.288
+ },
+ {
+  "word": "exactly",
+  "start": 34.328,
+  "end": 34.738
+ },
+ {
+  "word": "how",
+  "start": 34.778,
+  "end": 34.984
+ },
+ {
+  "word": "it",
+  "start": 35.024,
+  "end": 35.178
+ },
+ {
+  "word": "started.",
+  "start": 35.218,
+  "end": 35.68
+ },
+ {
+  "word": "Within",
+  "start": 35.68,
+  "end": 35.947
+ },
+ {
+  "word": "minutes,",
+  "start": 35.987,
+  "end": 36.33
+ },
+ {
+  "word": "fire",
+  "start": 36.37,
+  "end": 36.56
+ },
+ {
+  "word": "raced",
+  "start": 36.6,
+  "end": 36.829
+ },
+ {
+  "word": "across",
+  "start": 36.869,
+  "end": 37.135
+ },
+ {
+  "word": "the",
+  "start": 37.175,
+  "end": 37.328
+ },
+ {
+  "word": "roof,",
+  "start": 37.368,
+  "end": 37.596
+ },
+ {
+  "word": "and",
+  "start": 37.636,
+  "end": 37.789
+ },
+ {
+  "word": "the",
+  "start": 37.829,
+  "end": 37.981
+ },
+ {
+  "word": "band",
+  "start": 38.021,
+  "end": 38.212
+ },
+ {
+  "word": "kept",
+  "start": 38.252,
+  "end": 38.442
+ },
+ {
+  "word": "playing",
+  "start": 38.482,
+  "end": 38.787
+ },
+ {
+  "word": "to",
+  "start": 38.827,
+  "end": 38.941
+ },
+ {
+  "word": "keep",
+  "start": 38.981,
+  "end": 39.172
+ },
+ {
+  "word": "people",
+  "start": 39.212,
+  "end": 39.479
+ },
+ {
+  "word": "calm.",
+  "start": 39.519,
+  "end": 39.747
+ },
+ {
+  "word": "Families",
+  "start": 39.747,
+  "end": 40.1
+ },
+ {
+  "word": "hurried",
+  "start": 40.14,
+  "end": 40.454
+ },
+ {
+  "word": "toward",
+  "start": 40.494,
+  "end": 40.768
+ },
+ {
+  "word": "the",
+  "start": 40.808,
+  "end": 40.965
+ },
+ {
+  "word": "exits,",
+  "start": 41.005,
+  "end": 41.279
+ },
+ {
+  "word": "but",
+  "start": 41.319,
+  "end": 41.476
+ },
+ {
+  "word": "animal",
+  "start": 41.516,
+  "end": 41.791
+ },
+ {
+  "word": "chutes",
+  "start": 41.831,
+  "end": 42.105
+ },
+ {
+  "word": "and",
+  "start": 42.145,
+  "end": 42.302
+ },
+ {
+  "word": "equipment",
+  "start": 42.342,
+  "end": 42.734
+ },
+ {
+  "word": "blocked",
+  "start": 42.774,
+  "end": 43.088
+ },
+ {
+  "word": "some",
+  "start": 43.128,
+  "end": 43.324
+ },
+ {
+  "word": "of",
+  "start": 43.364,
+  "end": 43.481
+ },
+ {
+  "word": "them.",
+  "start": 43.521,
+  "end": 43.757
+ },
+ {
+  "word": "Performers,",
+  "start": 43.757,
+  "end": 44.212
+ },
+ {
+  "word": "workers",
+  "start": 44.252,
+  "end": 44.556
+ },
+ {
+  "word": "and",
+  "start": 44.596,
+  "end": 44.748
+ },
+ {
+  "word": "neighbours",
+  "start": 44.788,
+  "end": 45.206
+ },
+ {
+  "word": "helped",
+  "start": 45.246,
+  "end": 45.512
+ },
+ {
+  "word": "children",
+  "start": 45.552,
+  "end": 45.894
+ },
+ {
+  "word": "and",
+  "start": 45.934,
+  "end": 46.086
+ },
+ {
+  "word": "strangers",
+  "start": 46.126,
+  "end": 46.506
+ },
+ {
+  "word": "outside,",
+  "start": 46.546,
+  "end": 46.888
+ },
+ {
+  "word": "and",
+  "start": 46.928,
+  "end": 47.08
+ },
+ {
+  "word": "led",
+  "start": 47.12,
+  "end": 47.272
+ },
+ {
+  "word": "animals",
+  "start": 47.312,
+  "end": 47.615
+ },
+ {
+  "word": "to",
+  "start": 47.655,
+  "end": 47.769
+ },
+ {
+  "word": "safety.",
+  "start": 47.809,
+  "end": 48.113
+ },
+ {
+  "word": "Still,",
+  "start": 48.113,
+  "end": 48.426
+ },
+ {
+  "word": "one",
+  "start": 48.466,
+  "end": 48.645
+ },
+ {
+  "word": "hundred",
+  "start": 48.685,
+  "end": 49.043
+ },
+ {
+  "word": "and",
+  "start": 49.083,
+  "end": 49.262
+ },
+ {
+  "word": "sixty-seven",
+  "start": 49.302,
+  "end": 49.839
+ },
+ {
+  "word": "people",
+  "start": 49.879,
+  "end": 50.192
+ },
+ {
+  "word": "died,",
+  "start": 50.232,
+  "end": 50.5
+ },
+ {
+  "word": "many",
+  "start": 50.54,
+  "end": 50.764
+ },
+ {
+  "word": "of",
+  "start": 50.804,
+  "end": 50.938
+ },
+ {
+  "word": "them",
+  "start": 50.978,
+  "end": 51.202
+ },
+ {
+  "word": "children.",
+  "start": 51.242,
+  "end": 51.689
+ },
+ {
+  "word": "One",
+  "start": 51.689,
+  "end": 51.873
+ },
+ {
+  "word": "little",
+  "start": 51.913,
+  "end": 52.235
+ },
+ {
+  "word": "girl",
+  "start": 52.275,
+  "end": 52.505
+ },
+ {
+  "word": "was",
+  "start": 52.545,
+  "end": 52.729
+ },
+ {
+  "word": "remembered",
+  "start": 52.769,
+  "end": 53.275
+ },
+ {
+  "word": "for",
+  "start": 53.315,
+  "end": 53.499
+ },
+ {
+  "word": "decades",
+  "start": 53.539,
+  "end": 53.907
+ },
+ {
+  "word": "only",
+  "start": 53.947,
+  "end": 54.177
+ },
+ {
+  "word": "as",
+  "start": 54.217,
+  "end": 54.355
+ },
+ {
+  "word": "Little",
+  "start": 54.395,
+  "end": 54.717
+ },
+ {
+  "word": "Miss",
+  "start": 54.757,
+  "end": 54.987
+ },
+ {
+  "word": "fifteen",
+  "start": 55.027,
+  "end": 55.395
+ },
+ {
+  "word": "sixty-five.",
+  "start": 55.435,
+  "end": 55.988
+ },
+ {
+  "word": "Afterwards,",
+  "start": 55.988,
+  "end": 56.514
+ },
+ {
+  "word": "Connecticut",
+  "start": 56.554,
+  "end": 57.08
+ },
+ {
+  "word": "and",
+  "start": 57.12,
+  "end": 57.295
+ },
+ {
+  "word": "the",
+  "start": 57.335,
+  "end": 57.51
+ },
+ {
+  "word": "nation",
+  "start": 57.55,
+  "end": 57.857
+ },
+ {
+  "word": "demanded",
+  "start": 57.897,
+  "end": 58.292
+ },
+ {
+  "word": "flameproof",
+  "start": 58.332,
+  "end": 58.814
+ },
+ {
+  "word": "tents,",
+  "start": 58.854,
+  "end": 59.161
+ },
+ {
+  "word": "clear",
+  "start": 59.201,
+  "end": 59.464
+ },
+ {
+  "word": "exits,",
+  "start": 59.504,
+  "end": 59.811
+ },
+ {
+  "word": "trained",
+  "start": 59.851,
+  "end": 60.201
+ },
+ {
+  "word": "fire",
+  "start": 60.241,
+  "end": 60.461
+ },
+ {
+  "word": "crews",
+  "start": 60.501,
+  "end": 60.764
+ },
+ {
+  "word": "and",
+  "start": 60.804,
+  "end": 60.979
+ },
+ {
+  "word": "strict",
+  "start": 61.019,
+  "end": 61.326
+ },
+ {
+  "word": "inspections.",
+  "start": 61.366,
+  "end": 61.936
+ },
+ {
+  "word": "The",
+  "start": 61.936,
+  "end": 62.145
+ },
+ {
+  "word": "big",
+  "start": 62.185,
+  "end": 62.394
+ },
+ {
+  "word": "top",
+  "start": 62.434,
+  "end": 62.643
+ },
+ {
+  "word": "never",
+  "start": 62.683,
+  "end": 62.997
+ },
+ {
+  "word": "returned",
+  "start": 63.037,
+  "end": 63.507
+ },
+ {
+  "word": "to",
+  "start": 63.547,
+  "end": 63.704
+ },
+ {
+  "word": "Hartford.",
+  "start": 63.744,
+  "end": 64.267
+ },
+ {
+  "word": "But",
+  "start": 64.267,
+  "end": 64.445
+ },
+ {
+  "word": "every",
+  "start": 64.485,
+  "end": 64.753
+ },
+ {
+  "word": "clear",
+  "start": 64.793,
+  "end": 65.061
+ },
+ {
+  "word": "exit",
+  "start": 65.101,
+  "end": 65.324
+ },
+ {
+  "word": "in",
+  "start": 65.364,
+  "end": 65.498
+ },
+ {
+  "word": "a",
+  "start": 65.538,
+  "end": 65.627
+ },
+ {
+  "word": "crowded",
+  "start": 65.667,
+  "end": 66.025
+ },
+ {
+  "word": "tent",
+  "start": 66.065,
+  "end": 66.288
+ },
+ {
+  "word": "still",
+  "start": 66.328,
+  "end": 66.596
+ },
+ {
+  "word": "carries",
+  "start": 66.636,
+  "end": 66.993
+ },
+ {
+  "word": "their",
+  "start": 67.033,
+  "end": 67.301
+ },
+ {
+  "word": "lesson.",
+  "start": 67.341,
+  "end": 67.698
+ },
+ {
+  "word": "Wonder",
+  "start": 67.698,
+  "end": 68.069
+ },
+ {
+  "word": "must",
+  "start": 68.109,
+  "end": 68.374
+ },
+ {
+  "word": "never",
+  "start": 68.414,
+  "end": 68.732
+ },
+ {
+  "word": "come",
+  "start": 68.772,
+  "end": 69.038
+ },
+ {
+  "word": "before",
+  "start": 69.078,
+  "end": 69.449
+ },
+ {
+  "word": "safety.",
+  "start": 69.489,
+  "end": 69.913
+ }
+]
